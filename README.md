@@ -1,6 +1,6 @@
-# COM Hijack for CLSID {9FC8E510-A27C-4B3B-B9A3-BF65F00256A8}
+## COM Hijack for CLSID {9FC8E510-A27C-4B3B-B9A3-BF65F00256A8}
 
-## Interesting details
+### Interesting details
 
 The hijack targets chrome and msedge; it also works in explorer, but it is likely to crash.
 The callback used is **LdrCallEnclave**.
