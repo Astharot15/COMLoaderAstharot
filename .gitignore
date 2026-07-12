@@ -1,0 +1,33 @@
+## Visual Studio 2022 C++ Cache & Artifacts
+.vs/
+[Bb]in/
+[Oo]bj/
+[Dd]ebug/
+[Rr]elease/
+x64/
+x86/
+ARM/
+ARM64/
+
+## C++ Compiler and Linker Outputs
+*.pch
+*.pdb
+*.ilk
+*.idb
+*.obj
+*.iobj
+*.ipdb
+*.tlog
+*.lastbuildstate
+*.recipe
+*.log
+
+## Backup and Build Log Directories
+$SubDir$/
+Generated Files/
+_UpgradeReport_Files/
+
+## User-specific settings (Keep vcxproj, but ignore individual user layouts)
+*.user
+*.suo
+*.sln.docstates
